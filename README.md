@@ -14,7 +14,7 @@ Engineering intelligent systems for operational efficiency, cost reduction and p
 
 ## The Intelligence Cycle
 
-**Observe → Question → Verify → Quantify → Decide**
+**Orchestrate → Reason → Quantify → Execute → Value**
 
 *Evidence before inference. Verification, then action.*
 
@@ -28,7 +28,7 @@ Orchestration of reasoning, questioning, evaluation and verification.
 
 ### 02 — Operational Economics
 
-Tracing inefficiency to its source, quantifying its economic impact and identifying where operational performance can translate into profitability.
+Quantifying operational losses and determining where intervention creates value.
 
 ### 03 — AI Systems Engineering
 
