@@ -1,4 +1,4 @@
-![The Anatomy of Evidence — Q](./ORQEV%20Q.png)
+![The Anatomy of Evidence — Q](./ORQEV-Q.png)
 
 # Omar Itani
 
